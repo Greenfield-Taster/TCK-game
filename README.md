@@ -4,24 +4,29 @@
 
 ## Про проєкт
 
-Односторінковий сайт з відліком часу до лістингу коїну TCK. Темна кольорова схема, анімована монета та таймер зворотного відліку.
+Односторінковий сайт з відліком часу до лістингу коїну TCK. Темна кольорова схема, анімована левітуюча монета, таймер зворотного відліку та посилання на Telegram-бота.
 
-- Telegram-бот: [@TCK_GameBot](https://t.me/TCK_GameBot)
+- Telegram-бот: [@TCK_GameBot](https://t.me/TCK_GameBot/TCK_GameBot)
 
 ## Технології
 
-- React 18
-- CSS (окремі файли стилів)
-- GitHub Pages для хостингу
+- React 18 + Vite
+- CSS (окремі файли стилів на кожен компонент)
+- GitHub Pages для хостингу (gh-pages)
+- SEO: Open Graph, Twitter Card, favicon
 
 ## Запуск локально
 
 ```bash
 npm install
-npm start
+npm run dev
 ```
 
-Відкрийте [http://localhost:3000](http://localhost:3000) у браузері.
+## Збірка
+
+```bash
+npm run build
+```
 
 ## Деплой на GitHub Pages
 
