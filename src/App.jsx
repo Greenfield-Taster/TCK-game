@@ -6,10 +6,7 @@ import Footer from './components/Footer';
 function App() {
   return (
     <div className="app">
-      <div className="app__background">
-        <div className="app__road-line app__road-line--left" />
-        <div className="app__road-line app__road-line--right" />
-      </div>
+      <div className="app__background" />
 
       <header className="app__header">
         <h1 className="app__title">
@@ -22,6 +19,15 @@ function App() {
         <Coin />
         <Countdown />
       </main>
+
+      <a
+        className="app__bot-link"
+        href="https://t.me/TCK_GameBot/TCK_GameBot"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Грати в Telegram
+      </a>
 
       <Footer />
     </div>
