@@ -1,23 +1,29 @@
-import logo from './logo.svg';
 import './App.css';
+import Coin from './components/Coin';
+import Countdown from './components/Countdown';
+import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="app">
+      <div className="app__background">
+        <div className="app__road-line app__road-line--left" />
+        <div className="app__road-line app__road-line--right" />
+      </div>
+
+      <header className="app__header">
+        <h1 className="app__title">
+          <span className="app__title-tck">TCK</span>
+          <span className="app__title-sub">STREET HUSTLE</span>
+        </h1>
       </header>
+
+      <main className="app__main">
+        <Coin />
+        <Countdown />
+      </main>
+
+      <Footer />
     </div>
   );
 }
