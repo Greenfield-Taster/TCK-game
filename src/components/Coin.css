@@ -1,0 +1,99 @@
+.coin {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: levitate 3s ease-in-out infinite;
+}
+
+@keyframes levitate {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.coin__glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(245, 197, 24, 0.2) 0%,
+    rgba(245, 197, 24, 0.05) 50%,
+    transparent 70%
+  );
+  z-index: -1;
+}
+
+.coin__body {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 35% 35%,
+    #ffd700 0%,
+    #f5c518 30%,
+    #daa520 60%,
+    #b8860b 100%
+  );
+  box-shadow:
+    0 0 40px rgba(245, 197, 24, 0.4),
+    0 0 80px rgba(245, 197, 24, 0.15),
+    inset 0 -4px 12px rgba(0, 0, 0, 0.3),
+    inset 0 4px 12px rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid #daa520;
+}
+
+.coin__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.coin__text {
+  font-family: 'Russo One', sans-serif;
+  font-size: 3.2rem;
+  color: #8B6914;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.3), 0 -1px 0 rgba(0, 0, 0, 0.3);
+  letter-spacing: 4px;
+}
+
+.coin__icon {
+  width: 60px;
+  height: 38px;
+}
+
+.coin__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .coin__body {
+    width: 180px;
+    height: 180px;
+  }
+
+  .coin__glow {
+    width: 240px;
+    height: 240px;
+  }
+
+  .coin__text {
+    font-size: 2.6rem;
+  }
+
+  .coin__icon {
+    width: 48px;
+    height: 30px;
+  }
+}
