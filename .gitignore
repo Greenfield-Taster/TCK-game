@@ -5,6 +5,7 @@
 
 # Production build
 /build
+/dist
 
 # Testing
 /coverage
