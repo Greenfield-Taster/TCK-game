@@ -1,0 +1,79 @@
+.countdown {
+  text-align: center;
+}
+
+.countdown__label {
+  font-family: 'Russo One', sans-serif;
+  font-size: 1.3rem;
+  color: #a0a0b0;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.countdown__timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(26, 26, 46, 0.8);
+  border: 1px solid rgba(245, 197, 24, 0.2);
+  border-radius: 16px;
+  padding: 20px 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3), 0 0 20px rgba(245, 197, 24, 0.05);
+}
+
+.countdown__block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.countdown__value {
+  font-family: 'Russo One', sans-serif;
+  font-size: 2.4rem;
+  color: #f5c518;
+  text-shadow: 0 0 10px rgba(245, 197, 24, 0.3);
+  line-height: 1;
+}
+
+.countdown__unit {
+  font-size: 0.7rem;
+  color: #6a6a7a;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.countdown__separator {
+  font-family: 'Russo One', sans-serif;
+  font-size: 2rem;
+  color: #f5c518;
+  opacity: 0.5;
+  margin-bottom: 16px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .countdown__timer {
+    padding: 16px 20px;
+    gap: 4px;
+  }
+
+  .countdown__block {
+    min-width: 48px;
+  }
+
+  .countdown__value {
+    font-size: 1.8rem;
+  }
+
+  .countdown__separator {
+    font-size: 1.5rem;
+  }
+
+  .countdown__label {
+    font-size: 1rem;
+  }
+}
